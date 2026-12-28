@@ -14,6 +14,11 @@
 Software, code, machines and people for drawing with a pen plotter or a laser.
 Kept short on purpose: every entry here is something I would open again.
 
+**[Software and tools](#software-and-tools)**: [Preparing the file](#preparing-the-file) · [Image to plotter art](#image-to-plotter-art) · [Drivers and firmware](#drivers-and-firmware)<br>
+**[Generative art and code](#generative-art-and-code)**: [Maps](#maps)<br>
+**[Machines and materials](#machines-and-materials)**: [Ready made](#ready-made) · [Open source and self built](#open-source-and-self-built) · [Pens, paper and reference](#pens-paper-and-reference)<br>
+**[Community and inspiration](#community-and-inspiration)**
+
 ## Start here
 
 If you have never plotted anything, the shortest path runs through three of the
