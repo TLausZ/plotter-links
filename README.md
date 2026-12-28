@@ -6,7 +6,7 @@
 ██║     ███████╗╚██████╔╝   ██║      ██║   ███████╗██║  ██║  ██▓▒░
 ╚═╝     ╚══════╝ ╚═════╝    ╚═╝      ╚═╝   ╚══════╝╚═╝  ╚═╝
 
-  ╞════ a short list of plotter resources ════╡
+  ╞════ a short(ish) list of plotter resources ════╡
 ```
 
 # Plotter links
