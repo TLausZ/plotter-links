@@ -47,6 +47,7 @@ built your own. Everything else on this page is a detour worth taking later.
 <tr><td><a href="https://boxy-svg.com/">Boxy SVG</a> — lightweight SVG editor in the browser, quick fixes without opening Inkscape</td><td width="300"></td></tr>
 <tr><td><a href="https://graphite.rs/">Graphite</a> — open source vector editor with a procedural node graph, still alpha but runs in the browser, <a href="https://github.com/GraphiteEditor/Graphite">GitHub</a>, by <a href="https://github.com/Keavon">Keavon Chambers</a> and contributors</td><td width="300"></td></tr>
 <tr><td><a href="https://github.com/golanlevin/p5-single-line-font-resources">p5-single-line-font-resources</a> — <a href="https://github.com/golanlevin">Golan Levin</a>'s archive of single line fonts with p5.js code to render them, the way to put text on a plot</td><td width="300"></td></tr>
+<tr><td><a href="https://github.com/davebollinger/SLF63">SLF63</a> — single line fonts for clean text at small sizes, from sans and serif to handwriting, stored as plain polylines in JSON with p5.js sample code, by <a href="https://github.com/davebollinger">David Bollinger</a></td><td width="300"><img src="https://raw.githubusercontent.com/davebollinger/SLF63/main/SLF63_example.png" width="300" alt="Specimen sheet of the SLF63 single line fonts with styles and sizes"></td></tr>
 </table>
 
 ### Image to plotter art
